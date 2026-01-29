@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Profile</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<div class="profile-card">
+    <!-- Profile Picture -->
+    <img src="jin.jpg" alt="Profile Picture">
+
+    <!-- Profile Info -->
+    <h2><?php echo $name; ?>Jeann Valiente</h2>
+    <p id="address">Lapu-Lapu City<?php echo $address; ?></p>
+
+
+<!-- JavaScript -->
+<script>
+    function changeAddress() {
+        document.getElementById("address").innerHTML = "Lapu-lapu City";
+    }
+</script>
+
+</body>
+</html>
